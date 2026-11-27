@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">DirectBeam</string>
+    <string name="tab_send">Send</string>
+    <string name="tab_receive">Receive</string>
+    <string name="pick_photos_videos">Photos &amp; Videos</string>
+    <string name="pick_any_files">Files &amp; APKs</string>
+    <string name="send_files_cta">Send Files</string>
+    <string name="clear_queue">Clear</string>
+    <string name="wifi_direct_settings">Wi-Fi Direct Settings</string>
+    <string name="device_list_title">Wi-Fi Direct Devices</string>
+    <string name="scan_again">Scan</string>
+    <string name="grant_permission">Allow Nearby Wi-Fi</string>
+    <string name="permission_banner_title">Enable Wi-Fi Direct Discovery</string>
+    <string name="permission_banner_body">Allow Nearby Wi-Fi access so DirectBeam can list connected and nearby Android devices.</string>
+    <string name="browser_share_title">Android 4 / Browser Link</string>
+    <string name="browser_share_desc">If the other phone is connected via Wi-Fi Direct without DirectBeam installed, open this link in its browser:</string>
+    <string name="receiver_active_title">Ready to Receive</string>
+    <string name="create_p2p_group">Create Wi-Fi Direct Group</string>
+    <string name="leave_p2p_group">Disconnect Group</string>
+    <string name="received_files_title">Received Files</string>
+    <string name="no_received_files">No files received yet</string>
+    <string name="no_received_files_tip">Keep this screen open or connect via Wi-Fi Direct to receive files at full speed.</string>
+    <string name="cd_hero_illustration">Wi-Fi Direct high-speed wireless transfer illustration</string>
+    <string name="cd_remove_file">Remove file from queue</string>
+    <string name="cd_file_thumbnail">Selected file preview</string>
+    <string name="cd_open_file">Open received file</string>
+    <string name="cd_share_file">Share received file</string>
+</resources>

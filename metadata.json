@@ -1,0 +1,6 @@
+{
+  "name": "DirectBeam",
+  "description": "Super-fast Wi-Fi Direct file sharing app for Android devices with instant peer discovery and universal browser drop support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
